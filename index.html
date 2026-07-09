@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Apapacho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --coral:#FF6F59; --salvia:#3FA37E; --crema:#FDF6EC; --tinta:#3D2B1F; --suave:#8A7A6D; --borde:#EEE1D2; }
+  body { margin:0; background:var(--crema); color:var(--tinta); font-family:'Nunito Sans',sans-serif; line-height:1.65; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+  h1,h2 { font-family:'Quicksand',sans-serif; color:var(--tinta); }
+  h1 { font-size:2rem; } h2 { font-size:1.3rem; margin-top:2.2em; }
+  a { color:var(--coral); }
+  strong { color:var(--tinta); }
+  table { border-collapse:collapse; width:100%; font-size:.95rem; }
+  th,td { border:1px solid var(--borde); padding:10px 12px; text-align:left; vertical-align:top; }
+  th { background:#FBEFDF; font-family:'Quicksand',sans-serif; }
+  .marca { display:flex; align-items:center; gap:12px; margin-bottom:28px; }
+  .marca .punto { width:44px; height:44px; border-radius:50%; background:var(--coral); position:relative; flex:none; }
+  .marca .punto::after { content:"✓"; color:var(--crema); position:absolute; inset:0; display:grid; place-items:center; font-size:22px; font-weight:700; }
+  .marca span { font-family:'Quicksand',sans-serif; font-weight:700; font-size:1.4rem; }
+  footer { color:var(--suave); font-size:.85rem; margin-top:56px; border-top:1px solid var(--borde); padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="marca"><div class="punto"></div><span>Apapacho</span></div>
+  <h1>Política de privacidad de Apapacho</h1>
+<p><strong>Última actualización:</strong> 9 de julio de 2026
+<strong>Responsable del tratamiento:</strong> Daniel Flores Rojas (desarrollador independiente)
+<strong>Contacto de privacidad:</strong> danyflorojas@gmail.com</p>
+<p>Apapacho es una app para construir hábitos con amabilidad. Esa misma amabilidad aplica a tus datos: recopilamos lo mínimo, te lo explicamos sin letras chiquitas y nunca vendemos tu información. Este documento describe con honestidad qué datos usamos, para qué, y qué derechos tienes.</p>
+<h2>Lo esencial en 30 segundos</h2>
+<ul>
+<li><strong>Sin cuenta, tus datos no salen de tu teléfono.</strong> Apapacho funciona completa, local y anónima.</li>
+<li><strong>Con cuenta, sincronizamos solo lo necesario</strong> para que no pierdas tu progreso.</li>
+<li><strong>En un círculo, las demás personas solo ven tu nombre, tu parentesco y si ya cumpliste hoy.</strong> Nunca tus hábitos, registros ni notas.</li>
+<li><strong>No hay anuncios, no hay rastreadores de terceros y no vendemos datos.</strong> Nunca.</li>
+</ul>
+<h2>Qué datos tratamos y para qué</h2>
+<table>
+<thead>
+<tr>
+<th>Modo</th>
+<th>Datos</th>
+<th>Para qué</th>
+<th>Dónde viven</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sin cuenta</strong> (modo por defecto)</td>
+<td>Hábitos, registros diarios, notas, días de gracia, preferencias</td>
+<td>Que la app funcione</td>
+<td>Solo en tu dispositivo (almacenamiento local). No se envían a ningún servidor.</td>
+</tr>
+<tr>
+<td><strong>Con cuenta</strong> (opcional)</td>
+<td>Nombre, correo electrónico, contraseña (cifrada por el proveedor de autenticación), hábitos (nombre y categoría), registros diarios (fecha, si cumpliste y nota opcional de texto libre), días de gracia</td>
+<td>Iniciar sesión y sincronizar tu progreso entre sesiones y dispositivos</td>
+<td>Servidores de Supabase en EE. UU. (ver «Dónde se alojan tus datos»)</td>
+</tr>
+<tr>
+<td><strong>En un círculo</strong> (opcional, requiere cuenta)</td>
+<td>Tu nombre, el parentesco que tú declaras, un indicador agregado de si «ya cumpliste hoy» (sí/no), y tus reacciones (ánimos y regalos de días de gracia)</td>
+<td>Que hasta 5 personas de confianza se acompañen sin vigilarse</td>
+<td>Mismos servidores; visible <strong>únicamente</strong> para miembros de tu círculo</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Lo que los miembros de tu círculo NUNCA ven:</strong> cuáles son tus hábitos, tus registros, tus notas ni tus estadísticas. La base de datos está configurada (mediante reglas de acceso a nivel de fila y funciones agregadas) para que técnicamente no sea posible consultar esos datos de otra persona.</p>
+<p><strong>Analítica propia mínima.</strong> Para entender qué funciones ayudan y cuáles no, registramos eventos de uso en nuestra propia base de datos (no usamos SDKs de analítica de terceros). Solo ocurre si tienes sesión iniciada y solo contiene identificadores opacos, categorías y números — nunca texto libre, nombres de hábitos ni notas. Las apps cliente no pueden leer esta tabla.</p>
+<p><strong>Notificaciones.</strong> Los recordatorios son notificaciones locales programadas en tu propio dispositivo. Hoy no usamos notificaciones push remotas.</p>
+<h2>Base legal</h2>
+<p>Tratamos tus datos con base en tu <strong>consentimiento</strong>, que otorgas al crear una cuenta o unirte a un círculo, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) de México. Puedes retirar tu consentimiento en cualquier momento (ver «Derechos ARCO»). Si te encuentras en una jurisdicción con normas tipo GDPR, el consentimiento y la ejecución del servicio que solicitaste son las bases equivalentes; los derechos descritos abajo (acceso, rectificación, cancelación/supresión, oposición) aplican de forma análoga.</p>
+<h2>Dónde se alojan tus datos y transferencia internacional</h2>
+<p>Los datos sincronizados se alojan en <strong>Supabase</strong>, nuestro proveedor de infraestructura, en un proyecto ubicado en la región <strong>us-east-1 (Estados Unidos)</strong>. Al crear una cuenta consientes esta transferencia internacional. Supabase actúa como encargado del tratamiento y no usa tus datos para fines propios. (el acuerdo de tratamiento de datos con Supabase está en proceso de archivo).</p>
+<h2>Con quién compartimos datos</h2>
+<ul>
+<li><strong>Miembros de tu círculo:</strong> solo lo agregado descrito arriba (nombre, parentesco, «cumplió hoy», reacciones).</li>
+<li><strong>Proveedores de infraestructura:</strong> Supabase (base de datos y autenticación), estrictamente para operar el servicio.</li>
+<li><strong>Nadie más.</strong> No vendemos ni rentamos datos, no compartimos con anunciantes ni con brokers de datos. Solo entregaríamos datos a una autoridad ante un requerimiento legal válido.</li>
+</ul>
+<h2>Retención y borrado</h2>
+<ul>
+<li><strong>Datos locales (sin cuenta):</strong> están bajo tu control; se eliminan al borrar los datos de la app o desinstalarla.</li>
+<li><strong>Datos de cuenta:</strong> los conservamos mientras tu cuenta esté activa.</li>
+<li><strong>Borrado de cuenta:</strong> hoy todavía no existe un botón dentro de la app (está en nuestro plan de desarrollo). Mientras tanto, escríbenos a danyflorojas@gmail.com y eliminaremos tu cuenta y sus datos sincronizados en un plazo máximo de 20 días hábiles.</li>
+<li><strong>Exportación de datos:</strong> aún no está disponible dentro de la app; puedes solicitarla por el mismo correo.</li>
+</ul>
+<p>Somos honestos con esto: preferimos decirte lo que falta antes que prometer lo que no existe.</p>
+<h2>Tus derechos (ARCO)</h2>
+<p>Puedes ejercer en cualquier momento tus derechos de <strong>Acceso, Rectificación, Cancelación y Oposición</strong>, así como retirar tu consentimiento, escribiendo a danyflorojas@gmail.com desde el correo asociado a tu cuenta (o aportando información que permita verificar tu identidad). Responderemos dentro de los plazos que marca la LFPDPPP. Si consideras que no atendimos tu solicitud, puedes acudir a la autoridad de protección de datos de tu país (en México, la autoridad competente en materia de datos personales).</p>
+<h2>Menores de edad</h2>
+<p>Apapacho contempla círculos familiares donde pueden participar adolescentes. Si tienes menos de 18 años, necesitas el consentimiento y la supervisión de tu madre, padre o tutor para crear una cuenta o unirte a un círculo. Recomendamos el uso de la app a partir de los <strong>13 años</strong>. Si detectamos una cuenta de un menor sin consentimiento verificable de su tutor, la eliminaremos junto con sus datos. Las madres, padres o tutores pueden solicitar la revisión o eliminación de los datos de su hijo/a escribiendo al correo de contacto.</p>
+<h2>Cambios a esta política</h2>
+<p>Si cambiamos esta política, actualizaremos la fecha al inicio del documento y, si el cambio es relevante (por ejemplo, nuevos usos de datos), te lo avisaremos dentro de la app antes de que entre en vigor. Nunca aplicaremos retroactivamente un uso de datos que no hayas consentido.</p>
+<h2>Contacto</h2>
+<p>Dudas, solicitudes o reclamos: danyflorojas@gmail.com. Escríbenos en español; una persona real te va a responder.</p>
+  <footer>Apapacho — hábitos que se celebran mejor en compañía. Este documento también vive en el repositorio público <a href="https://github.com/danyflores7/apapacho-legal">apapacho-legal</a>.</footer>
+</main>
+</body>
+</html>
